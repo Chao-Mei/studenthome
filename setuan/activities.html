@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>校园社团活动管理网 - 活动列表</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <a href="index.html">校园社团活动管理网</a>
+            </div>
+            <div class="navbar-menu">
+                <ul class="navbar-nav">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="clubs.html">社团</a></li>
+                    <li><a href="activities.html" class="active">活动</a></li>
+                    <li><a href="login.html">登录</a></li>
+                    <li><a href="register.html">注册</a></li>
+                </ul>
+            </div>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主内容区域 -->
+    <main class="container">
+        <!-- 面包屑导航 -->
+        <div class="breadcrumb">
+            <a href="index.html">首页</a> &gt; <span>活动列表</span>
+        </div>
+
+        <!-- 页面标题 -->
+        <h1 class="page-title">社团活动</h1>
+        <p class="page-description">探索校园里丰富多彩的社团活动，找到感兴趣的参与其中</p>
+
+        <!-- 筛选和搜索区域 -->
+        <div class="filter-section">
+            <div class="filter-controls">
+                <div class="search-box">
+                    <input type="text" id="activity-search" placeholder="搜索活动名称或关键词...">
+                </div>
+                <div class="date-filter">
+                    <label for="activity-date">开始日期：</label>
+                    <input type="date" id="activity-date">
+                </div>
+            </div>
+        </div>
+
+        <!-- 活动列表区域 -->
+        <div id="activities-container" class="activities-grid">
+            <!-- 活动卡片将通过JavaScript动态生成 -->
+        </div>
+
+        <!-- 无结果提示 -->
+        <div id="no-results" class="no-results" style="display: none;">
+            <p>没有找到符合条件的活动</p>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>校园社团活动管理网</h3>
+                    <p>联系电话：12345678900</p>
+                    <p>电子邮箱：contact@school-clubs.com</p>
+                    <p>地址：学校地址，邮政编码</p>
+                </div>
+                <div class="footer-links">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="clubs.html">社团</a></li>
+                        <li><a href="activities.html">活动</a></li>
+                        <li><a href="login.html">登录</a></li>
+                        <li><a href="register.html">注册</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2024 校园社团活动管理网 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript 文件 -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

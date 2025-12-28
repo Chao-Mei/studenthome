@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>注册 - 校园社团活动管理网</title>
+    <!-- 引入Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- 引入Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <!-- 引入自定义CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fa fa-university" aria-hidden="true"></i>
+                <span class="text-primary">校园社团活动管理网</span>
+            </a>
+            <button class="navbar-toggle" type="button" data-toggle="collapse" data-target="#navbarNav">
+                <i class="fa fa-bars" aria-hidden="true"></i>
+            </button>
+            <div class="navbar-collapse collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html"><i class="fa fa-home" aria-hidden="true"></i> 首页</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="clubs.html"><i class="fa fa-users" aria-hidden="true"></i> 社团列表</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="activities.html"><i class="fa fa-calendar" aria-hidden="true"></i> 活动列表</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="apply.html"><i class="fa fa-plus-circle" aria-hidden="true"></i> 申请社团</a>
+                    </li>
+                </ul>
+                <div class="nav-login">
+                    <a class="nav-link" href="login.html"><i class="fa fa-sign-in" aria-hidden="true"></i> 登录</a>
+                    <a class="nav-link" href="register.html"><i class="fa fa-user-plus" aria-hidden="true"></i> 注册</a>
+                </div>
+                <div class="nav-user dropdown" style="display: none;">
+                    <a class="nav-link dropdown-toggle" href="#" id="userDropdown" role="button">
+                        <i class="fa fa-user" aria-hidden="true"></i>
+                        <span class="username"></span>
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="userDropdown">
+                        <a class="dropdown-item" href="#">
+                            <i class="fa fa-user-circle" aria-hidden="true"></i> 个人中心
+                        </a>
+                        <a class="dropdown-item" href="#">
+                            <i class="fa fa-bell" aria-hidden="true"></i> 通知
+                        </a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="#" id="logout-link">
+                            <i class="fa fa-sign-out" aria-hidden="true"></i> 退出登录
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主内容区域 -->
+    <main class="container py-8">
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+                <div class="card shadow-lg rounded-lg overflow-hidden">
+                    <div class="card-header bg-primary text-white text-center py-4">
+                        <h3 class="mb-0">用户注册</h3>
+                    </div>
+                    <div class="card-body p-6">
+                        <!-- 错误信息显示 -->
+                        <div id="register-error" class="alert alert-danger mb-4" style="display: none;"></div>
+                        
+                        <!-- 注册表单 --<form id="register-form">
+                            <div class="row mb-4">
+                                <div class="col-md-6">
+                                    <label for="register-username" class="form-label">用户名 *</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text"><i class="fa fa-user" aria-hidden="true"></i></span>
+                                        <input type="text" class="form-control" id="register-username" placeholder="请设置用户名" required>
+                                    </div>
+                                    <div class="form-text text-muted mt-1">用户名长度为4-20个字符，包含字母、数字或下划线</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="register-email" class="form-label">邮箱 *</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text"><i class="fa fa-envelope" aria-hidden="true"></i></span>
+                                        <input type="email" class="form-control" id="register-email" placeholder="请输入邮箱" required>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="row mb-4">
+                                <div class="col-md-6">
+                                    <label for="register-password" class="form-label">密码 *</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text"><i class="fa fa-lock" aria-hidden="true"></i></span>
+                                        <input type="password" class="form-control" id="register-password" placeholder="请设置密码" required>
+                                    </div>
+                                    <div class="form-text text-muted mt-1">密码长度至少8位，包含字母和数字</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="register-confirm-password" class="form-label">确认密码 *</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text"><i class="fa fa-lock" aria-hidden="true"></i></span>
+                                        <input type="password" class="form-control" id="register-confirm-password" placeholder="请再次输入密码" required>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row mb-4">
+                                <div class="col-md-6">
+                                    <label for="register-name" class="form-label">真实姓名 *</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text"><i class="fa fa-id-card" aria-hidden="true"></i></span>
+                                        <input type="text" class="form-control" id="register-name" placeholder="请输入真实姓名" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="register-student-id" class="form-label">学号 *</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text"><i class="fa fa-graduation-cap" aria-hidden="true"></i></span>
+                                        <input type="text" class="form-control" id="register-student-id" placeholder="请输入学号" required>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row mb-4">
+                                <div class="col-md-6">
+                                    <label for="register-major" class="form-label">专业 *</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text"><i class="fa fa-book" aria-hidden="true"></i></span>
+                                        <input type="text" class="form-control" id="register-major" placeholder="请输入专业" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="register-grade" class="form-label">年级 *</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text"><i class="fa fa-calendar" aria-hidden="true"></i></span>
+                                        <select class="form-control" id="register-grade" required>
+                                            <option value="">请选择年级</option>
+                                            <option value="2020">2020级</option>
+                                            <option value="2021">2021级</option>
+                                            <option value="2022">2022级</option>
+                                            <option value="2023">2023级</option>
+                                            <option value="2024">2024级</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mb-4">
+                                <label for="register-phone" class="form-label">手机号码 *</label>
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="fa fa-phone" aria-hidden="true"></i></span>
+                                    <input type="tel" class="form-control" id="register-phone" placeholder="请输入手机号码" required>
+                                </div>
+                            </div>
+                            <div class="mb-4 form-check">
+                                <input type="checkbox" class="form-check-input" id="terms-agreement" required>
+                                <label class="form-check-label" for="terms-agreement">
+                                    我已阅读并同意 <a href="#" class="text-primary">用户协议</a> 和 <a href="#" class="text-primary">隐私政策</a>
+                                </label>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100 py-2">
+                                <i class="fa fa-user-plus" aria-hidden="true"></i> 注册
+                            </button>
+                        </form>
+                    </div>
+                    <div class="card-footer text-center py-4 bg-gray-50">
+                        <p class="mb-0">
+                            已有账号？ <a href="login.html" class="text-primary">立即登录</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-white py-6">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h4><i class="fa fa-university" aria-hidden="true"></i> 校园社团活动管理网</h4>
+                    <p class="mt-2 text-gray-400">
+                        为校园社团提供一站式管理服务，助力校园文化建设和学生成长。
+                    </p>
+                </div>
+                <div class="col-md-4">
+                    <h4><i class="fa fa-link" aria-hidden="true"></i> 快速链接</h4>
+                    <ul class="list-unstyled mt-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white">首页</a></li>
+                        <li><a href="clubs.html" class="text-gray-400 hover:text-white">社团列表</a></li>
+                        <li><a href="activities.html" class="text-gray-400 hover:text-white">活动列表</a></li>
+                        <li><a href="apply.html" class="text-gray-400 hover:text-white">申请社团</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h4><i class="fa fa-envelope" aria-hidden="true"></i> 联系我们</h4>
+                    <ul class="list-unstyled mt-2">
+                        <li class="text-gray-400">
+                            <i class="fa fa-phone" aria-hidden="true"></i> 联系电话：123-4567-8910
+                        </li>
+                        <li class="text-gray-400">
+                            <i class="fa fa-envelope-o" aria-hidden="true"></i> 邮箱：contact@school-clubs.com
+                        </li>
+                        <li class="text-gray-400">
+                            <i class="fa fa-map-marker" aria-hidden="true"></i> 地址：校园路123号
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-gray-700 text-center text-gray-500">
+                <p>&copy; 2024 校园社团活动管理网. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 引入Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- 引入数据处理脚本 -->
+    <script type="module" src="js/data.js"></script>
+    <!-- 引入主脚本 --<script type="module" src="js/main.js"></script>
+</body>
+</html>

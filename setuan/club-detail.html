@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>社团详情 - 校园社团活动管理网</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <a href="index.html">校园社团活动管理网</a>
+            </div>
+            <div class="navbar-menu">
+                <div class="nav-links">
+                    <a href="index.html">首页</a>
+                    <a href="clubs.html">社团列表</a>
+                    <a href="activities.html">活动列表</a>
+                    <a href="club-apply.html">申请社团</a>
+                </div>
+                <div class="auth-links">
+                    <a href="login.html" class="btn btn-outline">登录</a>
+                    <a href="register.html" class="btn btn-primary">注册</a>
+                </div>
+            </div>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 社团详情区域 -->
+    <section class="club-detail-section">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">首页</a> &gt; <a href="clubs.html">社团列表</a> &gt; <span id="breadcrumb-club-name">社团名称</span>
+            </div>
+
+            <div class="club-header">
+                <div class="club-cover">
+                    <div class="cover-image" id="club-cover-image"></div>
+                    <div class="club-logo" id="club-logo"></div>
+                </div>
+                <div class="club-info-main">
+                    <h1 id="club-name">社团名称</h1>
+                    <div class="club-meta">
+                        <span class="club-category" id="club-category">分类标签</span>
+                        <span class="club-members" id="club-members">0 成员</span>
+                        <span class="club-activities" id="club-activities">0 活动</span>
+                    </div>
+                    <div class="club-actions">
+                        <a href="#" class="btn btn-primary" id="join-club-btn">加入社团</a>
+                        <a href="#" class="btn btn-outline" id="share-club-btn">分享</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="club-content">
+                <div class="club-details">
+                    <h2>社团介绍</h2>
+                    <div class="club-description" id="club-description">
+                        社团详细介绍内容将在这里显示...
+                    </div>
+
+                    <h2>联系方式</h2>
+                    <div class="club-contact-info" id="club-contact-info">
+                        <p>微信公众号：暂无</p>
+                        <p>QQ群：暂无</p>
+                        <p>电子邮箱：暂无</p>
+                    </div>
+
+                    <h2>社团特色</h2>
+                    <div class="club-features" id="club-features">
+                        <ul class="features-list">
+                            <li>特色内容1</li>
+                            <li>特色内容2</li>
+                            <li>特色内容3</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="club-sidebar">
+                    <div class="section-card">
+                        <h3>社团负责人</h3>
+                        <div class="leader-info" id="club-leader">
+                            <div class="leader-avatar">👤</div>
+                            <div class="leader-details">
+                                <p class="leader-name">负责人姓名</p>
+                                <p class="leader-role">社长</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section-card">
+                        <h3>最新活动</h3>
+                        <div class="recent-activities" id="recent-activities">
+                            <!-- 最新活动将通过JavaScript动态生成 -->
+                        </div>
+                    </div>
+
+                    <div class="section-card">
+                        <h3>加入须知</h3>
+                        <div class="join-instructions">
+                            <ul>
+                                <li>热爱社团相关活动
+                                </li>
+                                <li>积极参与社团活动
+                                </li>
+                                <li>遵守社团规章制度
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>校园社团活动管理网</h3>
+                    <p>为校园社团提供活动管理、成员招募、信息发布的综合平台</p>
+                </div>
+                <div class="footer-links">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="clubs.html">社团列表</a></li>
+                        <li><a href="activities.html">活动列表</a></li>
+                        <li><a href="club-apply.html">申请社团</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>联系我们</h4>
+                    <p>邮箱：contact@school.edu</p>
+                    <p>电话：010-12345678</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 校园社团活动管理网 - 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript 文件 -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

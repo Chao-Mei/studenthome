@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>校园社团活动管理网 - 活动详情</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <a href="index.html">校园社团活动管理网</a>
+            </div>
+            <div class="navbar-menu">
+                <ul class="navbar-nav">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="clubs.html">社团</a></li>
+                    <li><a href="activities.html">活动</a></li>
+                    <li><a href="login.html">登录</a></li>
+                    <li><a href="register.html">注册</a></li>
+                </ul>
+            </div>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主内容区域 -->
+    <main class="container">
+        <!-- 面包屑导航 -->
+        <div class="breadcrumb">
+            <a href="index.html">首页</a> &gt; <a href="activities.html">活动列表</a> &gt; <span id="breadcrumb-activity-title">活动详情</span>
+        </div>
+
+        <!-- 活动详情区域 -->
+        <div class="activity-detail-wrapper">
+            <div class="activity-detail-main">
+                <!-- 活动标题和基本信息 -->
+                <div class="activity-header">
+                    <h1 id="activity-title">活动标题</h1>
+                    <div class="activity-meta">
+                        <div class="meta-item">
+                            <span class="meta-label">社团：</span>
+                            <span id="activity-club">社团名称</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">日期：</span>
+                            <span id="activity-date">2024-01-01</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">时间：</span>
+                            <span id="activity-time">14:00-16:00</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">地点：</span>
+                            <span id="activity-location">教学楼A101</span>
+                        </div>
+                    </div>
+                    <a href="#" id="register-activity-btn" class="btn btn-primary">报名参加</a>
+                </div>
+
+                <!-- 活动描述 -->
+                <div class="activity-content">
+                    <h2>活动详情</h2>
+                    <p id="activity-description">活动描述内容将在这里显示...</p>
+                </div>
+            </div>
+
+            <!-- 侧边栏 -->
+            <div class="activity-sidebar">
+                <!-- 活动信息卡片 -->
+                <div class="info-card">
+                    <h3>活动信息</h3>
+                    <div class="info-list">
+                        <dl>
+                            <dd class="info-item">
+                                <span class="info-label">活动类型：</span>
+                                <span class="info-value">公开活动</span>
+                            </dd>
+                            <dd class="info-item">
+                                <span class="info-label">负责人：</span>
+                                <span class="info-value">活动负责人</span>
+                            </dd>
+                            <dd class="info-item">
+                                <span class="info-label">联系邮箱：</span>
+                                <span class="info-value">activity@school.edu</span>
+                            </dd>
+                        </dl>
+                    </div>
+                </div>
+
+                <!-- 相关活动 -->
+                <div class="related-activities">
+                    <h3>相关活动</h3>
+                    <div class="related-list">
+                        <!-- 相关活动将通过JavaScript动态生成 -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>校园社团活动管理网</h3>
+                    <p>联系电话：12345678900</p>
+                    <p>电子邮箱：contact@school-clubs.com</p>
+                    <p>地址：学校地址，邮政编码</p>
+                </div>
+                <div class="footer-links">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="clubs.html">社团</a></li>
+                        <li><a href="activities.html">活动</a></li>
+                        <li><a href="login.html">登录</a></li>
+                        <li><a href="register.html">注册</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2024 校园社团活动管理网 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript 文件 -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
